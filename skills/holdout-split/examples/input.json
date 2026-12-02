@@ -1,0 +1,10 @@
+{
+  "train_ids": [
+    "a",
+    "b",
+    "c"
+  ],
+  "holdout_ids": [
+    "d"
+  ]
+}
